@@ -1,0 +1,841 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Tector",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Homepage v1",
+            "screenshot": "screenshots\/homepage-v1.jpg",
+            "source": "templates\/homepage-v1.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/homepage-v1\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Homepage v2",
+            "screenshot": "screenshots\/homepage-v2.jpg",
+            "source": "templates\/homepage-v2.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/homepage-v2\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Careers",
+            "screenshot": "screenshots\/careers.jpg",
+            "source": "templates\/careers.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/careers\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Career Detail",
+            "screenshot": "screenshots\/career-detail.jpg",
+            "source": "templates\/career-detail.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/career-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Theme Builder - Footer",
+            "screenshot": "screenshots\/theme-builder-footer.jpg",
+            "source": "templates\/theme-builder-footer.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/?elementor_library=elementor-footer-743",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Theme Builder - Header",
+            "screenshot": "screenshots\/theme-builder-header.jpg",
+            "source": "templates\/theme-builder-header.json",
+            "preview_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/?elementor_library=elementor-header-741",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.5.6",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.6.3",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "businessman-going-out-from-car-and-holding-tablet-2021-09-03-21-10-29-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/businessman-going-out-from-car-and-holding-tablet-2021-09-03-21-10-29-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                }
+            ],
+            "filesize": 86496,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/businessman-going-out-from-car-and-holding-tablet--VPVWW6U"
+        },
+        {
+            "filename": "bodyguard-in-sunglasses-and-black-business-woman-2021-08-26-16-27-08-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/bodyguard-in-sunglasses-and-black-business-woman-2021-08-26-16-27-08-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 81676,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/bodyguard-in-sunglasses-and-black-business-woman-7YQXFHM"
+        },
+        {
+            "filename": "bodyguards-going-with-businessman-and-reviewing-te-2021-09-03-12-20-06-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/bodyguards-going-with-businessman-and-reviewing-te-2021-09-03-12-20-06-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 94593,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/bodyguards-going-with-businessman-and-reviewing-te-KDUBVW5"
+        },
+        {
+            "filename": "bodyguard-listening-security-earpiece-and-business-2022-01-28-10-19-40-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/bodyguard-listening-security-earpiece-and-business-2022-01-28-10-19-40-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 130130,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/bodyguard-listening-security-earpiece-and-business-FG4ESB6"
+        },
+        {
+            "filename": "bodyguards-and-businessman-sitting-in-a-black-car-2021-09-03-21-02-06-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/bodyguards-and-businessman-sitting-in-a-black-car-2021-09-03-21-02-06-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 94366,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/bodyguards-and-businessman-sitting-in-a-black-car-DWKMETF"
+        },
+        {
+            "filename": "handsome-bodyguard-listening-message-with-security-2021-08-29-18-18-52-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/handsome-bodyguard-listening-message-with-security-2021-08-29-18-18-52-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 65182,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-bodyguard-listening-message-with-security-UYEDKKW"
+        },
+        {
+            "filename": "business-woman-bodyguard-in-suit-on-background-2021-08-26-16-27-07-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/business-woman-bodyguard-in-suit-on-background-2021-08-26-16-27-07-utc-800x1198.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 106682,
+            "dimensions": [
+                962,
+                1440
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/business-woman-bodyguard-in-suit-on-background-XJL3MRS"
+        },
+        {
+            "filename": "Logo-Ipsum-3.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Logo-Ipsum-3.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 877,
+            "dimensions": [
+                119,
+                28
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-Ipsum-2.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Logo-Ipsum-2.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 766,
+            "dimensions": [
+                130,
+                30
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-Ipsum-4.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Logo-Ipsum-4.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 838,
+            "dimensions": [
+                131,
+                27
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "Logo-Ipsum-1.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Logo-Ipsum-1.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 793,
+            "dimensions": [
+                127,
+                30
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/logoipsum.com\/"
+        },
+        {
+            "filename": "two-bodyguards-waiting-for-businessman-standing-at-2021-08-29-18-19-01-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/two-bodyguards-waiting-for-businessman-standing-at-2021-08-29-18-19-01-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v1.json",
+                    "name": "Homepage v1"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 88311,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-bodyguards-waiting-for-businessman-standing-at-MSKNDMD"
+        },
+        {
+            "filename": "signature-03.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/signature-03.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                }
+            ],
+            "filesize": 1429,
+            "dimensions": [
+                152,
+                58
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "handsome-bodyguard-with-earphone-in-black-suit-usi-2021-08-30-01-44-51-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/handsome-bodyguard-with-earphone-in-black-suit-usi-2021-08-30-01-44-51-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 75277,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-bodyguard-with-earphone-in-black-suit-usi-QS3HSEZ"
+        },
+        {
+            "filename": "handsome-bodyguard-standing-and-listening-message-2021-08-29-18-19-14-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/handsome-bodyguard-standing-and-listening-message-2021-08-29-18-19-14-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 56690,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-bodyguard-standing-and-listening-message--A78BNHN"
+        },
+        {
+            "filename": "business-woman-bodyguard-in-suit-on-background-2021-08-26-16-26-18-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/business-woman-bodyguard-in-suit-on-background-2021-08-26-16-26-18-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage-v2.json",
+                    "name": "Homepage v2"
+                }
+            ],
+            "filesize": 86749,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/business-woman-bodyguard-in-suit-on-background-P6SVFGR"
+        },
+        {
+            "filename": "handsome-bodyguard-in-sunglasses-talking-by-portab-2021-08-29-18-18-45-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/handsome-bodyguard-in-sunglasses-talking-by-portab-2021-08-29-18-18-45-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 59027,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-bodyguard-in-sunglasses-talking-by-portab-P88D8US"
+        },
+        {
+            "filename": "portrait-of-a-bodyguard-in-a-stylish-suit-2021-08-29-21-21-04-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/portrait-of-a-bodyguard-in-a-stylish-suit-2021-08-29-21-21-04-utc-800x626.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 140019,
+            "dimensions": [
+                1440,
+                1126
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-a-bodyguard-in-a-stylish-suit-4H7AZRA"
+        },
+        {
+            "filename": "bodyguard-in-sunglasses-talking-by-portable-radio-2021-09-29-14-57-07-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/bodyguard-in-sunglasses-talking-by-portable-radio-2021-09-29-14-57-07-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                }
+            ],
+            "filesize": 69782,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/bodyguard-in-sunglasses-talking-by-portable-radio-YNBC3RM"
+        },
+        {
+            "filename": "cropped-image-of-two-bodyguards-protecting-falling-2022-02-07-10-36-24-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/cropped-image-of-two-bodyguards-protecting-falling-2022-02-07-10-36-24-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 108898,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/cropped-image-of-two-bodyguards-protecting-falling-QDQX5RU"
+        },
+        {
+            "filename": "smiling-businessman-walking-with-bodyguards-and-ta-2021-09-02-03-21-56-utc.jpg",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/smiling-businessman-walking-with-bodyguards-and-ta-2021-09-02-03-21-56-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 83016,
+            "dimensions": [
+                1440,
+                962
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/smiling-businessman-walking-with-bodyguards-and-ta-P6JESYF"
+        },
+        {
+            "filename": "World-map.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/World-map-800x454.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 59231,
+            "dimensions": [
+                1441,
+                818
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/business-dotted-world-map-KAKTEK5"
+        },
+        {
+            "filename": "Tector-Logo-2.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Tector-Logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/theme-builder-footer.json",
+                    "name": "Theme Builder - Footer"
+                }
+            ],
+            "filesize": 1094,
+            "dimensions": [
+                177,
+                49
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Tector-Logo-1.png",
+            "thumbnail_url": "https:\/\/templatekit.tokomoo.com\/bodyguardkit\/wp-content\/uploads\/sites\/82\/2022\/03\/Tector-Logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/theme-builder-header.json",
+                    "name": "Theme Builder - Header"
+                }
+            ],
+            "filesize": 1207,
+            "dimensions": [
+                177,
+                49
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
